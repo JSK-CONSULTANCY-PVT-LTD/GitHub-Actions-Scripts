@@ -1,0 +1,22 @@
+name: File operations in GitHub
+
+on: push
+
+jobs:
+    files:
+        runs-on: ubuntu-latest
+        steps:
+            - name: create a file
+              run: echo "I am AI ChatBot!" > devops.txt
+
+            - name: display the content of the file
+              run: echo devops.txt
+
+            - name: display the date
+              run: date
+
+            - name: display the files and directories
+              run: ls -lrth
+
+            - name: display the present location
+              run: pwd
