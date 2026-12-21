@@ -1,0 +1,11 @@
+name: Testing workflow
+on: push
+jobs:
+    test-job:
+        runs-on: ubuntu-latest
+        steps:
+          -name: hello display
+           run: echo "Hello! I'm chat assistant"
+
+          -name: date display
+           run: date
