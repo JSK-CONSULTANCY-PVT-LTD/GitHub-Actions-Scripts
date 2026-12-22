@@ -1,12 +1,14 @@
 name: validating without checkout
 
-on: push
+on: workflow_dispatch
 
 jobs:
     files:
         runs-on: ubuntu-latest
         steps:
-        
+            - name: checkout the repo
+              uses: actions/checkout@v7
+              
             - name: display the content of the file
               run: cat devops.txt
 
