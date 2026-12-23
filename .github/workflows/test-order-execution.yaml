@@ -11,18 +11,21 @@ jobs:
 
   job2:
       runs-on: ubuntu-latest
+      needs: job1
       steps:
         - name: Job 2 step
           run: echo "This is Job 2 execution"
 
   job3:
       runs-on: ubuntu-latest
+      needs: job2
       steps:
         - name: Job 3 step
           run: echo "This is Job 3 execution"
 
   job4:
       runs-on: ubuntu-latest
+      needs: job3
       steps:
         - name: Job 4 step
           run: echo "This is Job 4 execution"
