@@ -10,13 +10,9 @@ jobs:
               uses: actions/checkout@v7
               
             - name: display the content of the file
-              run: cat SRC/devops.txt
-              
-            - name: changing the permissions
-              run: chmod +x uptime.sh
-              
-            - name: script file
-              run: ./uptime.sh
-              
-            - name: display the date
-              run: date
+              run: |
+                ls -lrth 
+                pwd
+                cat SRC/devops.txt
+                chmod +x uptime.sh  
+                ./uptime.sh
